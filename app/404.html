@@ -2,8 +2,13 @@
 <html lang="pt-PT">
   <head>
     <meta charset="utf-8" />
+    <link rel="preconnect" href="https://ccwzqtdxugutkgdupgxc.supabase.co" crossorigin />
+    <link rel="preload" href="/Despacho/app/fonts/ionicons-sub.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/Despacho/app/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/Despacho/app/fonts/cinzel-700.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/Despacho/app/assets/assets/images/logo.9d5feaf07995febe2b28d3e9af2b8433.png" as="image" />
     <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>Despacho</title>
     <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
     <style id="expo-reset">
@@ -26,11 +31,31 @@
   <link rel="icon" href="/Despacho/app/favicon.ico"/>
     <link rel="manifest" href="/Despacho/app/manifest.webmanifest" />
     <link rel="apple-touch-icon" href="/Despacho/app/icons/apple-touch-icon.png" />
-    <meta name="theme-color" content="#082016" />
+    <meta name="theme-color" content="#F2F3F5" />
+    <meta name="color-scheme" content="light" />
+    <link rel="apple-touch-startup-image" media="(device-width: 402px) and (device-height: 874px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="/Despacho/app/splash/402x874@3.png" />
+    <link rel="apple-touch-startup-image" media="(device-width: 440px) and (device-height: 956px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="/Despacho/app/splash/440x956@3.png" />
+    <link rel="apple-touch-startup-image" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="/Despacho/app/splash/393x852@3.png" />
+    <link rel="apple-touch-startup-image" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="/Despacho/app/splash/430x932@3.png" />
+    <link rel="apple-touch-startup-image" media="(device-width: 420px) and (device-height: 912px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="/Despacho/app/splash/420x912@3.png" />
+    <link rel="apple-touch-startup-image" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="/Despacho/app/splash/390x844@3.png" />
+    <link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="/Despacho/app/splash/375x812@3.png" />
+    <link rel="apple-touch-startup-image" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="/Despacho/app/splash/428x926@3.png" />
+    <link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="/Despacho/app/splash/414x896@3.png" />
+    <link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="/Despacho/app/splash/414x896@2.png" />
+    <link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 736px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="/Despacho/app/splash/414x736@3.png" />
+    <link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="/Despacho/app/splash/375x667@2.png" />
+    <link rel="apple-touch-startup-image" media="(device-width: 768px) and (device-height: 1024px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="/Despacho/app/splash/768x1024@2.png" />
+    <link rel="apple-touch-startup-image" media="(device-width: 820px) and (device-height: 1180px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="/Despacho/app/splash/820x1180@2.png" />
+    <link rel="apple-touch-startup-image" media="(device-width: 834px) and (device-height: 1194px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="/Despacho/app/splash/834x1194@2.png" />
+    <link rel="apple-touch-startup-image" media="(device-width: 834px) and (device-height: 1112px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="/Despacho/app/splash/834x1112@2.png" />
+    <link rel="apple-touch-startup-image" media="(device-width: 1024px) and (device-height: 1366px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="/Despacho/app/splash/1024x1366@2.png" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="Despacho" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+      <script id="dd-prefetch">(function(){var L=["/Despacho/app/_expo/static/js/web/+not-found-224d7b847da704209bb2c8a7dc21c951.js","/Despacho/app/_expo/static/js/web/[id]-078600f736eaca83811122d3378184e1.js","/Despacho/app/_expo/static/js/web/[id]-36fefd9a5defec548c9eebf115bbef42.js","/Despacho/app/_expo/static/js/web/[id]-3d53f4c39b68cbfadb95dfafc3f94b00.js","/Despacho/app/_expo/static/js/web/[id]-43c8bc90edf10ad752bde91d9b255387.js","/Despacho/app/_expo/static/js/web/[id]-7ae487123feba72003c961cfa89d6e87.js","/Despacho/app/_expo/static/js/web/[id]-d80e082dd855f6a8ce24ed53f942cb7c.js","/Despacho/app/_expo/static/js/web/[id]-de40505785ed64356ba7de7ce44ef427.js","/Despacho/app/_expo/static/js/web/[token]-0b71258a42aa1b4da7f92e8484dfefde.js","/Despacho/app/_expo/static/js/web/[token]-3319ddd71b3fe0c450d75ffe65e084fd.js","/Despacho/app/_expo/static/js/web/[token]-ecb763136f84edbc3438e0f1421eafcb.js","/Despacho/app/_expo/static/js/web/_layout-6799e528fb75e0095c1a1c1659bd2e9b.js","/Despacho/app/_expo/static/js/web/_layout-6dec4aee3757fa1d0dbcd4cfba505165.js","/Despacho/app/_expo/static/js/web/_layout-fd70b4c3b90b908dd2c8e64633662e73.js","/Despacho/app/_expo/static/js/web/agenda-f7e8ad6cae1071bddf62931c6d362c71.js","/Despacho/app/_expo/static/js/web/alertas-4c006b8f8f36168b40a4d760e11d3b0c.js","/Despacho/app/_expo/static/js/web/arquivados-928451f96585539d4f1234604ef2207a.js","/Despacho/app/_expo/static/js/web/avisos-95464dbd165bbd6e215084f4ac851874.js","/Despacho/app/_expo/static/js/web/balanco-98cf34a454267e560ac22cdf1ca5529b.js","/Despacho/app/_expo/static/js/web/clientes-5cba6c7ea7c2ffab522e5864841c217f.js","/Despacho/app/_expo/static/js/web/dayList-cf29709dba54f828323648b1834ea7dd.js","/Despacho/app/_expo/static/js/web/definicoes-4d5466f98b7ea277091aac2cec4a3115.js","/Despacho/app/_expo/static/js/web/despesas-b7efefb0618601a7b98f5aaaff87ae9a.js","/Despacho/app/_expo/static/js/web/drivers-5233425d7f0c4a0aa8e1680f036c6f60.js","/Despacho/app/_expo/static/js/web/empresa-c42771e72d7aaaa185c5b050e0d12436.js","/Despacho/app/_expo/static/js/web/enviar-a2534b75b6ba3ae29ca26af47fc10d72.js","/Despacho/app/_expo/static/js/web/evolucao-7c3b0d8c0926748f38ce30f34fc7e68e.js","/Despacho/app/_expo/static/js/web/faturar-f0228dd3b51fdedfcbe002cf7e2f1c2d.js","/Despacho/app/_expo/static/js/web/financas-9b6692d63555f7260a4d4e8485cb0d0f.js","/Despacho/app/_expo/static/js/web/frota-adaa424216ee57587e865b108f61dd06.js","/Despacho/app/_expo/static/js/web/gestao-ea4728f2e1129f6852234c9cebb059c3.js","/Despacho/app/_expo/static/js/web/historico-116ac4f64a5a57ec5ff3da5e16d8fa4d.js","/Despacho/app/_expo/static/js/web/historico-14ffd66dda9eaa8672c057552a34acae.js","/Despacho/app/_expo/static/js/web/importBox-5dfb8675b9210e71b9ba80c4cb5bf971.js","/Despacho/app/_expo/static/js/web/index-192e32cc1a4ed91ce90750652b979216.js","/Despacho/app/_expo/static/js/web/login-e66b0ffd03d6047761dee6eaf4b04958.js","/Despacho/app/_expo/static/js/web/meus-a29978427c01cf2fd8feb8bb1c385493.js","/Despacho/app/_expo/static/js/web/movimentos-defee6d2cf4dd26c92b43ade239028c2.js","/Despacho/app/_expo/static/js/web/noShowReport-90a7f1edac776b965232f52b02961f32.js","/Despacho/app/_expo/static/js/web/novo-d52accfba90a554fc2c317a75b485288.js","/Despacho/app/_expo/static/js/web/pagar-8f8949c5b23e76fc63b46398cb332b5b.js","/Despacho/app/_expo/static/js/web/parceiros-a56c9297cafe29ec61493509d8fbbbe8.js","/Despacho/app/_expo/static/js/web/parceiros-e39d1d9ad96561fea9a7c74c3910d17d.js","/Despacho/app/_expo/static/js/web/plano-c6a6445c0127b67b49956ef6b54f22e7.js","/Despacho/app/_expo/static/js/web/procurar-ee18bc609f90075e814456dd64e53172.js","/Despacho/app/_expo/static/js/web/receber-263191f0c8717b90703401673db07f75.js","/Despacho/app/_expo/static/js/web/regras-d94d55b2791adefb367e1ec89ff81457.js","/Despacho/app/_expo/static/js/web/resumo-15882bf066e6106f34d26fbe18e1c1f3.js","/Despacho/app/_expo/static/js/web/sem-valor-7376ecf80991baf5ecb3a09c66b0ba8a.js","/Despacho/app/_expo/static/js/web/servicos-c7742100786723783c1465fe965bf330.js","/Despacho/app/_expo/static/js/web/sheet-009bdfffd218a292f5559053c2c964ac.js","/Despacho/app/_expo/static/js/web/varios-ed913acbfa9cae5af9d73bfcd3ba74a8.js","/Despacho/app/_expo/static/js/web/veiculos-6e9b38ec1c3d5f44144eee3ddc08ca83.js","/Despacho/app/_expo/static/js/web/vespera-af6873dd12d2de684980840464bef6e0.js"];function go(){L.forEach(function(h){var l=document.createElement('link');l.rel='prefetch';l.as='script';l.href=h;document.head.appendChild(l);});}
+addEventListener('load',function(){setTimeout(function(){(window.requestIdleCallback||setTimeout)(go);},2500);});})();</script>
   </head>
 
   <body>
@@ -39,7 +64,22 @@
       You need to enable JavaScript to run this app.
     </noscript>
     <!-- The root element for your Expo app. -->
-    <div id="root"></div>
-  <script src="/Despacho/app/_expo/static/js/web/entry-29d3e559be02d11fe34975987e8c770b.js" defer></script>
+    <div id="root"><style id="boot-skeleton">
+      html, body { background: #F2F3F5; margin: 0; }
+      .bk { max-width: 760px; width: 100%; margin: 0 auto; padding: calc(env(safe-area-inset-top, 0px) + 16px) 16px 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; }
+      .bk i { display: block; background: rgba(60,60,67,0.09); border-radius: 12px; }
+      .bk .g { background: rgba(255,255,255,0.8); }
+      .bk .pill { position: fixed; left: 14px; right: 14px; bottom: max(env(safe-area-inset-bottom, 0px), 12px); height: 64px; border-radius: 32px; background: rgba(255,255,255,0.8); }
+      @media (min-width: 900px) { .bk .pill { display: none } }
+    </style>
+    <div class="bk" aria-hidden="true">
+      <div class="p" style="display:flex;gap:10px"><div class="g" style="flex:1;height:44px;border-radius:22px"></div><div class="g" style="width:44px;height:44px;border-radius:22px"></div></div>
+      <div class="p" style="display:flex;flex-direction:column;gap:8px"><i style="width:150px;height:30px;border-radius:15px"></i><i style="width:230px;height:12px;border-radius:6px"></i></div>
+      <div class="p g" style="height:44px;border-radius:14px"></div>
+      <div class="p" style="display:flex;flex-direction:column;gap:12px"><i style="width:190px;height:16px;border-radius:8px"></i><div class="g" style="height:72px;border-radius:22px"></div></div>
+      <div class="p" style="display:flex;flex-direction:column;gap:12px"><i style="width:150px;height:16px;border-radius:8px"></i><div class="g" style="height:150px;border-radius:22px"></div></div>
+    </div>
+    <div class="bk"><div class="pill" aria-hidden="true"></div></div></div>
+  <script src="/Despacho/app/_expo/static/js/web/__expo-metro-runtime-ed4c1cfa6193d76fc294130e42bd1916.js" defer></script><script src="/Despacho/app/_expo/static/js/web/__common-2b430c8f74ee1b04c92579ea2abf5a32.js" defer></script><script src="/Despacho/app/_expo/static/js/web/entry-14f982def1bfce1150ac9e125c8ec984.js" defer></script>
 </body>
 </html>
