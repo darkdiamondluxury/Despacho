@@ -56,7 +56,9 @@ self.addEventListener('fetch', (e) => {
     // Antes esperava pela rede até 1,2 s em cada abertura. Sem nada guardado (1.ª vez), vai à rede como sempre.
     e.respondWith((async () => {
       const c = await caches.open(CACHE);
-      const net = fetch(req).then(async (r) => {
+      // pede sempre a página de início: os endereços dos ecrãs (/servicos…) não existem no servidor (404) e a página
+      // nova nunca ficava guardada (30/12/2026)
+      const net = fetch(SHELL, { cache: 'no-cache' }).then(async (r) => {
         if (r.ok) {
           const txt = await r.clone().text();
           const prev = await c.match(SHELL).then((x) => (x ? x.text() : '')).catch(() => '');
